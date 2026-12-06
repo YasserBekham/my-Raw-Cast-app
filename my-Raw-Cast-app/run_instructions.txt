@@ -1,0 +1,1 @@
+Open this folder in VS Code. See README.md for steps to run web/mobile/desktop placeholders.

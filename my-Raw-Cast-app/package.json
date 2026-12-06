@@ -1,0 +1,7 @@
+{
+  "name": "rawcast-starter",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ]
+}

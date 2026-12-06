@@ -1,0 +1,9 @@
+{
+  "name": "rawcast-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx http-server ./ -p 3000",
+    "start": "npx http-server ./ -p 3000"
+  }
+}
